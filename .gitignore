@@ -18,6 +18,7 @@ dataset/validate/*
 dataset/collector/*
 dataset/yolo_seg/*
 dataset2/*
+dataset3/*
 photos/*
 runs/
 **/*.zip
